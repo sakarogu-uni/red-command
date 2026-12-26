@@ -1,0 +1,8 @@
+{
+  "name": "RED COMMAND Desktop",
+  "short_name": "RED COMMAND",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808"
+}
