@@ -1,0 +1,39 @@
+
+@import url("../desktop/style.css");
+
+#app {
+  padding: 22px;
+}
+
+header {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.clock {
+  gap: 4px;
+  font-size: clamp(38px, 12vw, 65px);
+}
+
+.clock span {
+  padding: 9px 5px;
+  min-width: 1.35em;
+}
+
+.clock-area {
+  width: 100%;
+}
+
+.date {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.description {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+footer {
+  font-size: 8px;
+}
